@@ -1,4 +1,4 @@
-[https://raw.githubusercontent.com/mirapgl/.github/main/mirapgl-banner.png]
+<img src="https://raw.githubusercontent.com/mirapgl/.github/main/mirapgl-banner.png" alt="MiraPGL" width="100%">
 # MiraPGL
 
 **Open-source, safety-first programming language (`.mj`) for robotics, AI agents, and IoT.**
